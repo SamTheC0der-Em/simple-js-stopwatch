@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(210, 199, 199);
+  font-family: "Roboto", sans-serif;
+  font-size: 1.2rem;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: green;
+  text-transform: uppercase;
+}
+
+.stopwatch-container {
+  padding: 40px;
+  background-color: white;
+  box-shadow: 0 4px 12px 4px rgb(185, 181, 181);
+  border-radius: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.counter {
+  font-size: 6rem;
+  font-weight: 300;
+}
+
+.control-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 25px;
+  align-items: center;
+  justify-content: center;
+}
+
+.control-btn button {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border-radius: 12px;
+}
+
+.control-btn button:hover {
+  transform: scale(1.09);
+}
+
+.start-btn {
+  font-size: inherit;
+  padding: 6px 20px;
+  background-color: rgb(0, 128, 0);
+  color: white;
+  border: none;
+}
+
+.stop-btn {
+  font-size: inherit;
+  padding: 6px 20px;
+  background-color: rgb(255, 0, 0);
+  color: white;
+  border: none;
+}
+
+.reset-btn {
+  font-size: inherit;
+  padding: 6px 20px;
+  background-color: rgb(62, 66, 75);
+  color: white;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-color: white;
+  }
+
+  h1 {
+    order: 2;
+    color: red;
+    font-size: 3rem;
+    font-weight: 500;
+    text-transform: capitalize;
+  }
+
+  .counter {
+    font-size: 4rem;
+    font-weight: 200;
+  }
+  .stopwatch-container {
+    order: 1;
+    background-color: rgb(176, 173, 173);
+    margin-bottom: 10px;
+    margin-top: 0;
+    padding: 25px;
+    box-shadow: none;
+  }
+
+  .control-btn button {
+    padding: 4px 15px;
+    font-size: 0.9rem;
+    border-radius: 10px;
+  }
+}
